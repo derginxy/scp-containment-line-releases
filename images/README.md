@@ -1,6 +1,6 @@
 # Store screenshots
 
-Numbered store-page screenshots (01-66) for the CurseForge / MCPEDL project page, in the order of
+Numbered store-page screenshots (01-77) for the CurseForge / MCPEDL project page, in the order of
 `contact-sheet.jpg`. Images live here for direct linking in the description; nothing in this folder
 ships in the add-on.
 
@@ -72,3 +72,14 @@ ships in the add-on.
 | 64 | [64.jpg](64.jpg) |
 | 65 | [65.jpg](65.jpg) |
 | 66 | [66.jpg](66.jpg) |
+| 67 | [67.jpg](67.jpg) |
+| 68 | [68.jpg](68.jpg) |
+| 69 | [69.jpg](69.jpg) |
+| 70 | [70.jpg](70.jpg) |
+| 71 | [71.jpg](71.jpg) |
+| 72 | [72.jpg](72.jpg) |
+| 73 | [73.jpg](73.jpg) |
+| 74 | [74.jpg](74.jpg) |
+| 75 | [75.jpg](75.jpg) |
+| 76 | [76.jpg](76.jpg) |
+| 77 | [77.jpg](77.jpg) |
